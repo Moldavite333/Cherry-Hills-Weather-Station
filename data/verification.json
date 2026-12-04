@@ -6,7 +6,7 @@
     "elevationFt": 5423,
     "tz": "America/Denver"
   },
-  "updatedAt": "2026-12-03T02:28:09.310Z",
+  "updatedAt": "2026-12-04T04:25:35.436Z",
   "currentStation": {
     "id": "KAPA",
     "name": "Denver - Centennial Airport",
@@ -17,9 +17,9 @@
   },
   "collector": {
     "state": "running",
-    "lastAttempt": "2026-12-03T02:28:09.310Z",
-    "lastPredictionCapture": "2026-12-03T02:28:09.310Z",
-    "lastObservation": "2026-12-03T02:15:00.000Z",
+    "lastAttempt": "2026-12-04T04:25:35.436Z",
+    "lastPredictionCapture": "2026-12-04T04:25:35.436Z",
+    "lastObservation": "2026-12-04T03:30:00.000Z",
     "modelFeeds": 10,
     "nwsForecast": true,
     "notes": [
@@ -6638,7 +6638,18 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "verified",
+      "observation": {
+        "time": "2026-12-03T13:00:00.000Z",
+        "tempF": 32,
+        "stationId": "KAPA",
+        "stationName": "Denver - Centennial Airport",
+        "stationElevationFt": 5869,
+        "stationElevationDifferenceFt": 446,
+        "stationDistanceKm": 12.1,
+        "kind": "nearby NWS station (not house)"
+      },
+      "errorF": 4.4
     },
     {
       "issuedAt": "2026-12-01T05:00:00.000Z",
@@ -6673,7 +6684,18 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "verified",
+      "observation": {
+        "time": "2026-12-03T05:00:00.000Z",
+        "tempF": 44.6,
+        "stationId": "KAPA",
+        "stationName": "Denver - Centennial Airport",
+        "stationElevationFt": 5869,
+        "stationElevationDifferenceFt": 446,
+        "stationDistanceKm": 12.1,
+        "kind": "nearby NWS station (not house)"
+      },
+      "errorF": -0.6
     },
     {
       "issuedAt": "2026-12-01T05:00:00.000Z",
@@ -6720,7 +6742,18 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "verified",
+      "observation": {
+        "time": "2026-12-04T01:55:00.000Z",
+        "tempF": 39.2,
+        "stationId": "KAPA",
+        "stationName": "Denver - Centennial Airport",
+        "stationElevationFt": 5869,
+        "stationElevationDifferenceFt": 446,
+        "stationDistanceKm": 12.1,
+        "kind": "nearby NWS station (not house)"
+      },
+      "errorF": -2.3
     },
     {
       "issuedAt": "2026-12-02T02:00:00.000Z",
@@ -6744,7 +6777,18 @@
       "modelCount": 8,
       "sourceCount": 9,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "verified",
+      "observation": {
+        "time": "2026-12-04T01:55:00.000Z",
+        "tempF": 39.2,
+        "stationId": "KAPA",
+        "stationName": "Denver - Centennial Airport",
+        "stationElevationFt": 5869,
+        "stationElevationDifferenceFt": 446,
+        "stationDistanceKm": 12.1,
+        "kind": "nearby NWS station (not house)"
+      },
+      "errorF": -3.1
     },
     {
       "issuedAt": "2026-12-03T02:00:00.000Z",
@@ -6765,6 +6809,42 @@
       "localHour": "2026-12-05T19:00",
       "leadHours": 72,
       "forecastTempF": 33.1,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-04T04:00:00.000Z",
+      "capturedAt": "2026-12-04T04:25:35.436Z",
+      "validAt": "2026-12-05T04:00:00.000Z",
+      "localHour": "2026-12-04T21:00",
+      "leadHours": 24,
+      "forecastTempF": 35.2,
+      "modelCount": 8,
+      "sourceCount": 9,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-04T04:00:00.000Z",
+      "capturedAt": "2026-12-04T04:25:35.436Z",
+      "validAt": "2026-12-06T04:00:00.000Z",
+      "localHour": "2026-12-05T21:00",
+      "leadHours": 48,
+      "forecastTempF": 33.2,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-04T04:00:00.000Z",
+      "capturedAt": "2026-12-04T04:25:35.436Z",
+      "validAt": "2026-12-07T04:00:00.000Z",
+      "localHour": "2026-12-06T21:00",
+      "leadHours": 72,
+      "forecastTempF": 24.6,
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
