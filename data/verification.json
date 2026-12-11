@@ -6,7 +6,7 @@
     "elevationFt": 5423,
     "tz": "America/Denver"
   },
-  "updatedAt": "2026-12-10T09:43:22.182Z",
+  "updatedAt": "2026-12-11T05:56:08.302Z",
   "currentStation": {
     "id": "KAPA",
     "name": "Denver - Centennial Airport",
@@ -17,9 +17,9 @@
   },
   "collector": {
     "state": "running",
-    "lastAttempt": "2026-12-10T09:43:22.182Z",
-    "lastPredictionCapture": "2026-12-10T09:43:22.182Z",
-    "lastObservation": "2026-12-10T09:30:00.000Z",
+    "lastAttempt": "2026-12-11T05:56:08.302Z",
+    "lastPredictionCapture": "2026-12-11T05:56:08.302Z",
+    "lastObservation": "2026-12-11T04:55:00.000Z",
     "modelFeeds": 10,
     "nwsForecast": true,
     "notes": [
@@ -7535,7 +7535,18 @@
       "modelCount": 4,
       "sourceCount": 5,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "verified",
+      "observation": {
+        "time": "2026-12-10T13:25:00.000Z",
+        "tempF": 28.4,
+        "stationId": "KAPA",
+        "stationName": "Denver - Centennial Airport",
+        "stationElevationFt": 5869,
+        "stationElevationDifferenceFt": 446,
+        "stationDistanceKm": 12.1,
+        "kind": "nearby NWS station (not house)"
+      },
+      "errorF": -2.2
     },
     {
       "issuedAt": "2026-12-08T04:00:00.000Z",
@@ -7593,7 +7604,18 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "verified",
+      "observation": {
+        "time": "2026-12-11T03:53:00.000Z",
+        "tempF": 37,
+        "stationId": "KAPA",
+        "stationName": "Denver - Centennial Airport",
+        "stationElevationFt": 5869,
+        "stationElevationDifferenceFt": 446,
+        "stationDistanceKm": 12.1,
+        "kind": "nearby NWS station (not house)"
+      },
+      "errorF": -2.6
     },
     {
       "issuedAt": "2026-12-08T18:00:00.000Z",
@@ -7628,7 +7650,18 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "verified",
+      "observation": {
+        "time": "2026-12-10T18:00:00.000Z",
+        "tempF": 48.2,
+        "stationId": "KAPA",
+        "stationName": "Denver - Centennial Airport",
+        "stationElevationFt": 5869,
+        "stationElevationDifferenceFt": 446,
+        "stationDistanceKm": 12.1,
+        "kind": "nearby NWS station (not house)"
+      },
+      "errorF": -4.6
     },
     {
       "issuedAt": "2026-12-08T18:00:00.000Z",
@@ -7675,7 +7708,18 @@
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "verified",
+      "observation": {
+        "time": "2026-12-11T04:55:00.000Z",
+        "tempF": 37.4,
+        "stationId": "KAPA",
+        "stationName": "Denver - Centennial Airport",
+        "stationElevationFt": 5869,
+        "stationElevationDifferenceFt": 446,
+        "stationDistanceKm": 12.1,
+        "kind": "nearby NWS station (not house)"
+      },
+      "errorF": -3.4
     },
     {
       "issuedAt": "2026-12-09T05:00:00.000Z",
@@ -7699,7 +7743,18 @@
       "modelCount": 8,
       "sourceCount": 9,
       "nwsIncluded": true,
-      "status": "pending"
+      "status": "verified",
+      "observation": {
+        "time": "2026-12-10T21:00:00.000Z",
+        "tempF": 55.4,
+        "stationId": "KAPA",
+        "stationName": "Denver - Centennial Airport",
+        "stationElevationFt": 5869,
+        "stationElevationDifferenceFt": 446,
+        "stationDistanceKm": 12.1,
+        "kind": "nearby NWS station (not house)"
+      },
+      "errorF": -2.6
     },
     {
       "issuedAt": "2026-12-09T21:00:00.000Z",
@@ -7756,6 +7811,42 @@
       "localHour": "2026-12-13T02:00",
       "leadHours": 72,
       "forecastTempF": 18.9,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-11T05:00:00.000Z",
+      "capturedAt": "2026-12-11T05:56:08.302Z",
+      "validAt": "2026-12-12T05:00:00.000Z",
+      "localHour": "2026-12-11T22:00",
+      "leadHours": 24,
+      "forecastTempF": 34.1,
+      "modelCount": 8,
+      "sourceCount": 9,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-11T05:00:00.000Z",
+      "capturedAt": "2026-12-11T05:56:08.302Z",
+      "validAt": "2026-12-13T05:00:00.000Z",
+      "localHour": "2026-12-12T22:00",
+      "leadHours": 48,
+      "forecastTempF": 23.3,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-11T05:00:00.000Z",
+      "capturedAt": "2026-12-11T05:56:08.302Z",
+      "validAt": "2026-12-14T05:00:00.000Z",
+      "localHour": "2026-12-13T22:00",
+      "leadHours": 72,
+      "forecastTempF": 23,
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
