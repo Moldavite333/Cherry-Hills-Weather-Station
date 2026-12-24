@@ -6,7 +6,7 @@
     "elevationFt": 5423,
     "tz": "America/Denver"
   },
-  "updatedAt": "2026-12-24T01:30:22.573Z",
+  "updatedAt": "2026-12-24T10:30:07.642Z",
   "currentStation": {
     "id": "KAPA",
     "name": "Denver - Centennial Airport",
@@ -17,8 +17,8 @@
   },
   "collector": {
     "state": "running",
-    "lastAttempt": "2026-12-24T01:30:22.573Z",
-    "lastPredictionCapture": "2026-12-24T01:30:22.573Z",
+    "lastAttempt": "2026-12-24T10:30:07.642Z",
+    "lastPredictionCapture": "2026-12-24T10:30:07.642Z",
     "lastObservation": "2026-12-24T01:05:00.000Z",
     "modelFeeds": 10,
     "nwsForecast": true,
@@ -10025,6 +10025,42 @@
       "localHour": "2026-12-26T18:00",
       "leadHours": 72,
       "forecastTempF": 34.1,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-24T10:00:00.000Z",
+      "capturedAt": "2026-12-24T10:30:07.642Z",
+      "validAt": "2026-12-25T10:00:00.000Z",
+      "localHour": "2026-12-25T03:00",
+      "leadHours": 24,
+      "forecastTempF": 30.2,
+      "modelCount": 8,
+      "sourceCount": 9,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-24T10:00:00.000Z",
+      "capturedAt": "2026-12-24T10:30:07.642Z",
+      "validAt": "2026-12-26T10:00:00.000Z",
+      "localHour": "2026-12-26T03:00",
+      "leadHours": 48,
+      "forecastTempF": 29.9,
+      "modelCount": 7,
+      "sourceCount": 8,
+      "nwsIncluded": true,
+      "status": "pending"
+    },
+    {
+      "issuedAt": "2026-12-24T10:00:00.000Z",
+      "capturedAt": "2026-12-24T10:30:07.642Z",
+      "validAt": "2026-12-27T10:00:00.000Z",
+      "localHour": "2026-12-27T03:00",
+      "leadHours": 72,
+      "forecastTempF": 27.2,
       "modelCount": 7,
       "sourceCount": 8,
       "nwsIncluded": true,
